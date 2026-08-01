@@ -1,6 +1,6 @@
 const Sidebar = () => {
   return (
-    <div className="h-full border-r border-[var(--border)]">
+    <div className="h-full border-r border-border">
       Sidebar
     </div>
   );

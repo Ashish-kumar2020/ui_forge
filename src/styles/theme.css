@@ -1,31 +1,77 @@
 :root {
-  /* Background */
-  --background: #000000;
+  /* ==========================================
+     Backgrounds
+  ========================================== */
 
-  /* Surface */
+  --background: #000000;
+  --foreground: #ffffff;
+
   --surface: #090909;
   --surface-secondary: #111111;
   --surface-hover: #181818;
 
-  /* Border */
+  /* ==========================================
+     Cards / Popovers
+  ========================================== */
+
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+
+  /* ==========================================
+     Primary
+  ========================================== */
+
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+
+  /* ==========================================
+     Secondary
+  ========================================== */
+
+  --secondary: var(--surface-secondary);
+  --secondary-foreground: var(--foreground);
+
+  /* ==========================================
+     Accent
+  ========================================== */
+
+  --accent: var(--surface-hover);
+  --accent-foreground: var(--foreground);
+
+  /* ==========================================
+     Muted
+  ========================================== */
+
+  --muted: var(--surface-secondary);
+  --muted-foreground: #737373;
+
+  /* ==========================================
+     Borders / Inputs
+  ========================================== */
+
   --border: #232323;
   --border-hover: #3a3a3a;
 
-  /* Text */
-  --text-primary: #ffffff;
-  --text-secondary: #b3b3b3;
-  --text-muted: #737373;
+  --input: var(--border);
+  --ring: var(--primary);
 
-  /* Accent */
-  --primary: #3b82f6;
-  --primary-hover: #2563eb;
+  /* ==========================================
+     Status
+  ========================================== */
 
-  /* Status */
   --success: #22c55e;
   --warning: #f59e0b;
   --danger: #ef4444;
 
-  /* Radius */
+  /* ==========================================
+     Radius
+  ========================================== */
+
+  --radius: 12px;
+
   --radius-panel: 14px;
   --radius-card: 12px;
   --radius-button: 10px;

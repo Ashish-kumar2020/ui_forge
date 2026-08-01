@@ -1,6 +1,6 @@
 const Props = () => {
   return (
-    <div className="border-b border-[var(--border)]">
+    <div className="border-b border-border">
       Props
     </div>
   );

@@ -1,8 +1,8 @@
-
+import PlaygroundLayout from "../../layouts/PlaygroundLayout"
 
 const Playground = () => {
   return (
-    <div>Playground</div>
+   <PlaygroundLayout/>
   )
 }
 
